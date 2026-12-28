@@ -1,5 +1,5 @@
 # gamepi43-desktop-controller
-# GamePi43 Desktop Controller (X11 required) - Maps GamePi43 buttons to mouse, keyboard, and system controls on Raspberry Pi OS.
+# GamePi43 Desktop Controller (X11 required) - Maps GamePi43 buttons to mouse, keyboard, and system controls on Raspberry Pi OS
 
 Maps the [Waveshare GamePi43](https://www.waveshare.com/wiki/GamePi43)
 game controller buttons to mouse and keyboard actions on Raspberry Pi OS,
