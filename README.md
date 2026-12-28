@@ -8,7 +8,7 @@ controls.
 
 ## Use Case
 
-The GamePi43 is a 3D-printed enclosure for the Raspberry Pi 3B+/4B with a
+The GamePi43 is an enclosure for the Raspberry Pi 3B+/4B with a
 built-in game controller. Out of the box, the buttons are exposed as a
 joystick device via the `mk_arcade_joystick_rpi` kernel module, which is
 useless for general desktop navigation.
