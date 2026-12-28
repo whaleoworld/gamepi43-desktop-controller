@@ -5,6 +5,16 @@ game controller buttons to mouse and keyboard actions on Raspberry Pi OS,
 turning the D-pad into a cursor and the face buttons into click/scroll
 controls.
 
+## Disclaimer
+
+This project is provided "as is", without warranty of any kind, express or
+implied, including but not limited to the warranties of merchantability,
+fitness for a purpose, and non-infringement. The author assumes no
+liability for any damage to your hardware, data loss, or any other
+consequences resulting from the use of this software. You are responsible
+for ensuring your hardware is compatible and that you follow the
+installation instructions at your own risk.
+
 ## Use Case
 
 The GamePi43 is an enclosure for the Raspberry Pi 3B+/4B with a
